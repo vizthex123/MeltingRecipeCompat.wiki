@@ -13,7 +13,7 @@
 | [Biomes o' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)																							|✔			|			    |			    |2.2							|				|
 | [Blood Magic](https://www.curseforge.com/minecraft/mc-mods/blood-magic)																											|✔			|			    |			    |2.0							|				|
 | [BluePower](https://www.curseforge.com/minecraft/mc-mods/blue-power)																												|✔			|			    |			    |2.2							|				|
-| [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)																															|✔			|			    |			    |2.2							|				|
+| [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)																															|✔			|			    |			    |2.2							|Requires [Tinkers Integrations and Tweaks](https://www.curseforge.com/minecraft/mc-mods/tcintegrations) for most recipes.|
 | [Bygone Nether](https://www.curseforge.com/minecraft/mc-mods/bygone-nether)																									|✔			|			    |			    |2.1							|				|
 | [ChickenChunks 1.8+](https://www.curseforge.com/minecraft/mc-mods/chicken-chunks-1-8)																				|✔			|			    |			    |2.0							|				|
 | [Clayworks](https://www.curseforge.com/minecraft/mc-mods/clayworks)																													|✔			|			    |			    |2.2							|				|
@@ -41,7 +41,7 @@
 | [Iron Bookshelves](https://www.curseforge.com/minecraft/mc-mods/iron-bookshelves)																							|✔			|			    |			    |2.2							|				|
 | [Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)																												|✔			|			    |			    |2.2							|				|
 | [Iron Chests: Restocked](https://www.curseforge.com/minecraft/mc-mods/ironchests)																							|✔			|			    |			    |2.2							|				|
-| [Iron Jetpacks](https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks)																										|✔			|			    |			    |2.2							|Only has partial support since I can't use NBT data in melting recipes|
+| [Iron Jetpacks](https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks)																										|✔			|			    |			    |2.2							|Only supports the Coils and Jetpacks since I can't use NBT data in melting recipes|
 | [Lightman's Currency](https://www.curseforge.com/minecraft/mc-mods/lightmans-currency)																				|✔			|				|				|									|				|
 | [Lightman's Currency Tech](https://www.curseforge.com/minecraft/mc-mods/lc-tech)																							|✔			|				|				|									|				|
 | [Long Fall Boots](https://www.curseforge.com/minecraft/mc-mods/long-fall-boots)																									|✔			|				|			    |1.0.1						|				|
@@ -56,7 +56,7 @@
 | [Neapolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan)																												|✔			|			    |			    |2.2							|				|
 | [Netherific](https://www.curseforge.com/minecraft/mc-mods/netherific)																													|✔			|			    |			    |2.2							|				|
 | [Obscuria's Essentials (Legacy)](https://www.curseforge.com/minecraft/mc-mods/ob-core)																					|✔			|				|				|									|				|
-| [Oh the Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go)																|✔			|			    |			    |2.1							|				|
+| [Oh the Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go)																|✔			|			    |			    |2.1							|Requires [Tinkers Integrations and Tweaks](https://www.curseforge.com/minecraft/mc-mods/tcintegrations) for most recipes.|
 | [Only Paxel](https://www.curseforge.com/minecraft/mc-mods/only-paxel)																													|✔			|			    |			    |2.1							|				|
 | [OpenBlocks Elevator](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator)																			|✔			|				|				|									|				|
 | [Portality](https://www.curseforge.com/minecraft/mc-mods/portality)																														|✔			|			    |			    |2.2							|				|
