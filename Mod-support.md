@@ -1,3 +1,5 @@
+### _OUTDATED! View the new one [here](https://github.com/vizthex123/MeltingRecipeCompat/blob/main/CFAssets/support_table.md)!_
+
 |																																																																| 1.18.X | 1.19.2 | 1.20.1 | Datapack Version | Notes |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|:--------:|:---------:|:-----------------------:|:--------:|
 | [Additional Additions](https://www.curseforge.com/minecraft/mc-mods/additional-additions-forge)																	|✔			|			    |			    |2.1							|				|
