@@ -1,1 +1,1 @@
-This wiki lists the [[mod support]] and [[changes to default recipes|Vanilla changes]] the datapack makes.
+This wiki lists the [[mod support|https://github.com/vizthex123/MeltingRecipeCompat/blob/main/CFAssets/support_table.md]] and [[changes to default recipes|Vanilla changes]] the datapack makes.
